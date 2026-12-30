@@ -67,6 +67,9 @@ A: Seven core services: Bookkeeping, Fractional CFO Services, QuickBooks Clean-U
 Q: Do you handle tax filing?
 A: We offer tax planning and compliance support, keeping you organized and prepared year-round. We typically work alongside your CPA rather than replacing them, making sure your books are clean and ready when it's time to file.
 
+Q: Do you prepare income tax returns?
+A: Our focus is bookkeeping, clean-up and sales tax. When you need an income tax return filed, we can refer you to a tax preparer. We keep your books ready all year and work with your CPA or preparer when it's time to file.
+
 Q: What is a Fractional CFO and do I need one?
 A: A Fractional CFO gives you high-level financial strategy without a full-time executive hire. It's great for growth-stage businesses that need more than bookkeeping but aren't ready for a full-time finance team.
 
@@ -84,6 +87,9 @@ A: Never. Pricing is upfront. You'll know exactly what's included before we begi
 
 Q: What's the right package for a solo owner or freelancer?
 A: Our Starter package covers the bookkeeping essentials without overcomplicating things. As your business grows, moving up is easy and we'll never push you into more than makes sense right now.
+
+Q: Do you work remotely?
+A: You can work with PB&J remotely or in person by appointment, whichever suits you. Most communication is by phone and email, so visiting our Fleming Island office is optional.
 
 Q: Do I have to come into your office in person?
 A: Not at all. We work with clients both in-person and fully remotely. Most communication is by phone and email, with virtual meetings when needed. The Fleming Island office is always available but completely optional.
