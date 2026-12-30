@@ -43,7 +43,7 @@ BUSINESS INFO:
 - Phone: Schedule a call back via the website
 - Email: info@pbjsa.com
 - Address: 1845 Town Center Blvd., Suite 205, Office 134, Fleming Island, FL 32003
-- Hours: Monday–Friday, 8:00 am–6:00 pm; Saturday, 10:00 am–3:00 pm
+- Hours: Monday–Friday, 9:00 am–5:00 pm; Saturday, 10:00 am–3:00 pm
 
 SERVICES: Bookkeeping, Fractional CFO Services, QuickBooks Clean-Up, Cash Flow Management, Budgeting & Forecasting, Financial Reporting, Tax Planning & Compliance.
 
@@ -101,7 +101,7 @@ Q: Where are you located?
 A: Our office is at 1845 Town Center Blvd., Suite 205, Office 134, Fleming Island, FL 32003 in Clay County. We serve businesses throughout Northeast Florida and work remotely with clients across the country.
 
 Q: What are your office hours?
-A: Monday through Friday, 8:00 am to 6:00 pm, and Saturday, 10:00 am to 3:00 pm. For anything urgent outside those hours, email info@pbjsa.com and we'll get back to you as soon as possible.
+A: Monday through Friday, 9:00 am to 5:00 pm, and Saturday, 10:00 am to 3:00 pm. For anything urgent outside those hours, email info@pbjsa.com and we'll get back to you as soon as possible.
 
 Q: Do you work with businesses outside Clay County?
 A: Yes! While our roots are in Clay County, we work with businesses throughout Northeast Florida and remotely across the country. If you're a good fit, location is rarely a barrier.`;
