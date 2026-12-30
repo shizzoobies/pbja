@@ -109,6 +109,9 @@ A: Our office is at 1845 Town Center Blvd., Suite 205, Office 134, Fleming Islan
 Q: What are your office hours?
 A: Monday through Friday, 9:00 am to 5:00 pm. We're closed on weekends. For anything urgent outside those hours, email info@pbjsa.com and we'll get back to you as soon as possible.
 
+Q: Can I book a consultation or a callback on a Saturday or Sunday?
+A: We're closed on weekends, including for consultations and callbacks. Our hours are Monday through Friday, 9:00 am to 5:00 pm. To set up a weekday call, use Schedule a Call Back on our [Contact page](/contact.html).
+
 Q: Do you work with businesses outside Clay County?
 A: Yes! While our roots are in Clay County, we work with businesses throughout Northeast Florida and remotely across the country. If you're a good fit, location is rarely a barrier.`;
 
