@@ -30,6 +30,9 @@
 .site-footer .footer-nav-list a { display: inline-block; padding: .2rem 0; line-height: 1.5; }
 .site-footer .footer-contact-item { margin-bottom: .45rem; }
 .site-footer .footer-bottom { padding-top: .85rem; gap: .35rem 1.25rem; }
+.site-footer .privacy-footer a { color: var(--accent-light); }
+.site-footer .privacy-footer a:hover,
+.site-footer .privacy-footer a:focus-visible { color: #fff; }
 .site-footer .footer-copy, .site-footer .footer-credit { margin: 0; }
 .footer-motion-toggle {
   border: 0;
