@@ -1,28 +1,7 @@
-# AI search crawlers — allowed for retrieval/search, not training
-# Training is restricted via Content-Signal below
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
+# Cloudflare adds training crawler restrictions on pbjsa.com.
+# Search crawlers can access public pages under the rules below.
 
 User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: meta-externalagent
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: CCBot
 Allow: /
 
 # All other crawlers
